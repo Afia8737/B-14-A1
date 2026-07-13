@@ -202,5 +202,10 @@ header{
     list-style: none;
     gap: 20px;
 }
-
+.list-color{
+    color: blue;
+}
+.span-color{
+    color: black;
+}
 
