@@ -1,0 +1,1 @@
+I try to design a Home page for my website. It's a coding Related website. Where i include nav, header named Code.connect.create, speaker section, priceing section. I need one more section. Suggest me a section details that i can use.
