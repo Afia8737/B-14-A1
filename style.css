@@ -62,7 +62,7 @@ header{
     border-radius: 10px;
     position: absolute;
     bottom: 8%;
-    left: 600px;
+    left: 615px;
 }
 .Meet{
     text-align: center;
@@ -74,7 +74,7 @@ header{
 .speaker{
     width:1200px;
     max-height:100%;
-    margin: 50px auto;
+    margin: 20px auto ;
 }
 .speaker-grid{
     display:grid;
@@ -104,7 +104,7 @@ header{
 }
 .price{
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 20px auto;
     text-align: center;
 }
 .price-grid{
@@ -129,6 +129,7 @@ header{
     color: blue;
     border-radius: 10px;
     border-color: solid #2563eb;
+    bottom: 2%;
 }
 .price-card2{
     background:#0b132b;
@@ -209,5 +210,5 @@ header{
     color: black;
 }
 .span-color2{
-    color: white;
+    color: gray;
 }
